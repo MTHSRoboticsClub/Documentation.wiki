@@ -1,3 +1,5 @@
+<img align="right" width="10%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/2017_logo.png">
+
 **Chillout 1778 Integrated Driver Control**  
 Moving FIRST® Robotics Competition driver control beyond the games. 
 
@@ -18,6 +20,8 @@ To be clear, some of the following technologies are used by other FRC teams, but
 
 A drive system should start at the driver. So, central to the Freezy Drive system is a custom drive controller. After some research into industrial and professional applications, we decided that a Radio Control two-stick transmitter style controller was a good place to start. There are some advantages to using the RC form factor:
 
+<img align="right" width="40%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/freezy_gimbal.png">
+
 * The larger RC gimbals have a smoother action than the traditional FRC controllers, due to their relatively tight ball bearings.
 * The stick size allows for a high level of accuracy than a gamepad, because the sticks are larger and have more grip. And, RC style sticks allow for a faster response than the larger joystick style because moving only the fingers is faster than having to move the whole arm.
 * The sticks can be used in two ways; a driver may use a pinch motion to hold the sticks or a driver can use the thumbs. The knurl patterns on the edge and the spike patterns on the ends of the stick help in both cases. This leads to a very solid connection between the drivers fingers and the joysticks and therefore greater control for the driver.
@@ -28,7 +32,11 @@ The Freezy driver separates the throttle from the directional control into two s
 
 Next we looked at the RC controller box. Drivers need a series of additional buttons to control auxiliary systems. Most of the time in FRC there are monetary triggers, but they also can be small toggle switches. We modified the controller switches by installing two momentary switches in the upper corners. This allows for easy access by the drivers for QuickTurn and additional functions.
 
+<img align="center" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/freezy_layout.png">
+
 To keep fine control of turning, yet give the robot the ability to turn within in its own radius like a tank drive when needed, we use a QuickTurn. When the button is depressed, the robot can turn a much tighter radius. This allow for some very tight turns and an almost drifting-like motion at speed. The drivers use it for very short periods of time, but find it very useful.
+
+<img align="right" width="40%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/freezy_cable.png">
 
 There are other toggle switches on the front of the controller for more permanent mode switching. For instance, we use one toggle to control the angle of the camera to assist with driver vision.
 
@@ -43,7 +51,9 @@ The software code is a key link between the upgraded robot drive and evolved dri
 Some of the important aspects of the Freezy code are:
 
 * The Freezy Drive uses a very quick loop to look at the joystick position every 50 ms. The loop saves the last position of the stick and can make instantaneous decisions on sensitivity, speed and motor speed based on the instantaneous motion direction of the stick. Based on the change in position, the loop tries to anticipate the continued movement of the sticks. In this way the software can adjust the output of the motors depending on if the driver is moving into a turn or coming out of a turn.
-* While joysticks normally exhibit a linear response to the position of the stick, Freezy Drive uses a function to increase the strength at the initial movement of the stick and then reduces strength of the motion of the stick at its extreme. This makes the sticks feel very sensitive at small movements and less sensitive when the robot is going fast or turning to the extreme. The position of the sticks are plotted onto a non-linear curve by using a specific Sin() function three times. Each iteration of the function {sin(/2*W*C)/sin(/2*C)} increases the strength of the nonlinear response of the sticks where W is the position of the sticks and C is a constant that can adjust the strength of the effect. The /2value shifts the phase of the Sin() curves so they start at 0 and go to 1.
+* While joysticks normally exhibit a linear response to the position of the stick, Freezy Drive uses a function to increase the strength at the initial movement of the stick and then reduces strength of the motion of the stick at its extreme. This makes the sticks feel very sensitive at small movements and less sensitive when the robot is going fast or turning to the extreme. The position of the sticks are plotted onto a non-linear curve by using a specific `Sin()` function three times. Each iteration of the function `{sin(/2*W*C)/sin(/2*C)}` increases the strength of the nonlinear response of the sticks where W is the position of the sticks and C is a constant that can adjust the strength of the effect. The `/2` value shifts the phase of the `Sin()` curves so they start at 0 and go to 1.
+
+<div align="center"><img align="middle" width="80%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/freezy_sin_curve.png"></div>
 
 We would like to thank team 33, the Killer Bees, creators of “Culver Drive”, and 254, the Cheesy Poofs, creators of “Cheesy Drive”, for sharing their software code. Their work has been critical in understanding what is possible. We have made our drive code public in hopes that other teams can benefit from our work also.
 
