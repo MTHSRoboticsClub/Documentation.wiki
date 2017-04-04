@@ -90,8 +90,9 @@ Publish the complete system and our discoveries to help other teams.
     * Experiment with addition joystick tips and textures
     * Develop further grip comfort
 
-## Contact
-Chill Out 1778 Driver and Software: Mark Takatsuka
-Chill Out 1778 President: Ian Davidson
-first1778mths@gmail.com
-First1778.org
+## Contact  
+
+Chill Out 1778 Driver and Software: Mark Takatsuka  
+Chill Out 1778 President: Ian Davidson  
+first1778mths@gmail.com  
+First1778.org  
