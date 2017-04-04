@@ -1,4 +1,4 @@
-**Chillout 1778 Integrated Driver Control**
+**Chillout 1778 Integrated Driver Control**  
 Moving FIRST® Robotics Competition driver control beyond the games. 
 
 ## Overview
