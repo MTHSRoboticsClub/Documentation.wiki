@@ -92,8 +92,8 @@ Publish the complete system and our discoveries to help other teams.
 
 ## Awards
 
-- Glacier Peak PNW District Event - [Creativity Award Sponsored by Xerox](https://www.firstinspires.org/resource-library/frc/awards-based-on-creativity-innovation)  
-- Pacific Northwest Regional - [Innovation in Control Award Sponsored by Rockwell Automation](https://www.firstinspires.org/resource-library/frc/awards-based-on-creativity-innovation)
+- [Creativity Award Sponsored by Xerox](https://www.firstinspires.org/resource-library/frc/awards-based-on-creativity-innovation) - Glacier Peak PNW District Event
+- [Innovation in Control Award Sponsored by Rockwell Automation](https://www.firstinspires.org/resource-library/frc/awards-based-on-creativity-innovation) - Pacific Northwest Regional
 
 ## Contact  
 
