@@ -1,4 +1,4 @@
-<img align="right" width="20%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/2017_logo.png">
+<img align="right" width="15%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/2017_logo.png">
 
 **Chillout 1778 Integrated Driver Control**  
 Moving FIRST® Robotics Competition driver control beyond the games. 
