@@ -96,5 +96,3 @@ Chill Out 1778 Driver and Software: Mark Takatsuka
 Chill Out 1778 President: Ian Davidson  
 first1778mths@gmail.com  
 First1778.org  
-
-<img align="left" width="35%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/controllerclear.jpg">
