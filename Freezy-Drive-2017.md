@@ -91,8 +91,9 @@ Publish the complete system and our discoveries to help other teams.
     * Develop further grip comfort
 
 ## Awards
-Glacier Peak PNW District Event - [Creativity Award Sponsored by Xerox](https://www.firstinspires.org/resource-library/frc/awards-based-on-creativity-innovation)
-Pacific Northwest Regional - [Innovation in Control Award Sponsored by Rockwell Automation](https://www.firstinspires.org/resource-library/frc/awards-based-on-creativity-innovation)
+
+- Glacier Peak PNW District Event - [Creativity Award Sponsored by Xerox](https://www.firstinspires.org/resource-library/frc/awards-based-on-creativity-innovation)  
+- Pacific Northwest Regional - [Innovation in Control Award Sponsored by Rockwell Automation](https://www.firstinspires.org/resource-library/frc/awards-based-on-creativity-innovation)
 
 ## Contact  
 
