@@ -19,9 +19,10 @@ The home of [Chillout team 1778](http://first1778.org/) competing in FIRST FRC.
   * [Override the Existing Power button](https://devtalk.nvidia.com/default/topic/780560/jetson-tk1-override-existing-power-button/)
   * [Chief Delphi Power-on Discussion](https://www.chiefdelphi.com/forums/showthread.php?p=1641430)
 * Protecting the TK1
+  * [Carrier boards and protectors for the Tegra](http://elinux.org/Jetson_TX1#Ecosystem_Products)
   * [Acrylic Cover](https://www.amazon.com/Puget-Systems-Acrylic-Enclosure-NVIDIA/dp/B01AYPGMJS)
   * [Acrylic Protective Shield](https://ae01.alicdn.com/kf/HTB1shgQJpXXXXXMXpXXq6xXFXXXo/for-NVIDIA-Jetson-TX1-Acrylic-protective-shell-case.jpg)
-  * [Carrier Boards for the TK1](http://linuxgizmos.com/rugged-jetson-tx1-carrier-boards-start-at-175-dollars/)
+  * [Rugged Carrier Boards for the TK1](http://linuxgizmos.com/rugged-jetson-tx1-carrier-boards-start-at-175-dollars/)
 * Thermal Considerations
   * [Replacing the fan with a heatsink](http://elinux.org/Jetson/Thermal#Replacing_the_fan_with_a_heatsink)
 * Additional Add-on Boards
