@@ -17,6 +17,7 @@ The home of [Chillout team 1778](http://first1778.org/) competing in FIRST FRC.
   * [Power Consumption Discussion](https://devtalk.nvidia.com/default/topic/724503/jetson-tk1-power-consumption/)
   * [Hack a direct power connection](http://myzharbot.robot-home.it/blog/electronics/howto-hacking-jetson-tx1-power-connector/)
   * [Override the Existing Power button](https://devtalk.nvidia.com/default/topic/780560/jetson-tk1-override-existing-power-button/)
+  * [Automatic Boot-up of the TX1](https://electronics.stackexchange.com/questions/213296/auto-start-after-power-off-in-nvidia-tk1-board)
   * [Chief Delphi Power-on Discussion](https://www.chiefdelphi.com/forums/showthread.php?p=1641430)
 * Protecting the TK1
   * [Carrier boards and protectors for the Tegra](http://elinux.org/Jetson_TX1#Ecosystem_Products)
