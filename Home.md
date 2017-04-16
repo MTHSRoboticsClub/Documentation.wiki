@@ -11,6 +11,7 @@ The home of [Chillout team 1778](http://first1778.org/) competing in FIRST FRC.
 ## Nvidia TX1 Vision Project
 
 * [Nvidia TK1 FRC Discussion on Chief Delphi](https://www.chiefdelphi.com/forums/showthread.php?t=129827)
+* [WPI documentation for Jetson](http://wpilib.screenstepslive.com/s/4485/m/63630/l/679399-jetson-tx1-developer-kit)
 * [Platform Documentation](http://elinux.org/Jetson_TX1#Platform_Documentation)
 * Powering the TX1
   * [Power Requirements](http://elinux.org/Jetson/Jetson_TK1_Power)
