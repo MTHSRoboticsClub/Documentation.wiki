@@ -1,3 +1,4 @@
+<img align="right" width="15%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/2017_logo.png">
 **Documentation Library**  
 The home of [Chillout team 1778](http://first1778.org/) competing in FIRST FRC.
 
