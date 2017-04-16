@@ -10,6 +10,7 @@ The home of [Chillout team 1778](http://first1778.org/) competing in FIRST FRC.
 
 ## Nvidia TX1 Vision Project
 
+* [Computer vision Deep learning example on FRC field](https://www.youtube.com/watch?v=4KlYdCBdjEg)
 * [Nvidia TK1 FRC Discussion on Chief Delphi](https://www.chiefdelphi.com/forums/showthread.php?t=129827)
 * [WPI documentation for Jetson](http://wpilib.screenstepslive.com/s/4485/m/63630/l/679399-jetson-tx1-developer-kit)
 * [Platform Documentation](http://elinux.org/Jetson_TX1#Platform_Documentation)
