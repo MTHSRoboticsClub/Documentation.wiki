@@ -4,6 +4,9 @@ The home of [Chillout team 1778](http://first1778.org/) competing in FIRST FRC.
 ## Engineering Projects
 * [Freezy Drive 2017](Freezy-Drive-2017)
 * Freezy Drive V2.0 2018
+  * Comparing Controllers. Is there something better?
+  * What makes a good gimbal?
+  * As good as it gets.....
 
 ## Software Projects
 * [Using Raspberry Pi for Vision Targeting and Video](Vision-with-Raspberry-Pi-and-OpenCL)
