@@ -18,6 +18,7 @@ Pros:
 * They are ergonomic with well placed triggers and buttons.
 * They have many buttons.
 * They can also have a 3rd twist axis on the joystick
+* Generally rugged construction, they will last for years.
 
 Cons:
 * Because of their large size they demand a lot movement between extremes. The need for the drive to move their complete arm to manipulate the joystick makes the motions clumsy compared to other controls. This can slow the ability to change the direction quickly.
