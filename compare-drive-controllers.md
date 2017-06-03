@@ -6,7 +6,7 @@ Taking a technical look at driver control.
 ## Overview
 In our development of Freezy Drive we took a look at existing drive controller in FRC.  Here is a summary of some of those findings.
 
-<img align="left" width="25%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/joystick_resolution_sketch.png">
+<img align="right" width="40%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/joystick_resolution_sketch.png">
 
 ## The Gaming Joystick
 
