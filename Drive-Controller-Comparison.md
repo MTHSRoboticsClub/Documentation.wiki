@@ -42,4 +42,10 @@ Cons:
 * The joysticks are very small. This makes the fine control difficult.  We see this in tests when position values can be noisy. The quality of the potentiometer pots is not great.
 * The physical tension, centering and the feel of the joystick cannot be adjusted.
 
+## Video Game Racing Wheel
 
+## USB RC Style Flight Simulator
+
+## Higher End RC Controller
+
+## Freezy Drive 2.0
