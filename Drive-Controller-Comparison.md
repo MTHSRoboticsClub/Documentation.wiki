@@ -21,9 +21,9 @@ Pros:
 * Generally rugged construction, they will last for years.
 
 Cons:
+* Our tests show that the joysticks has only 127 steps across each axis extreme.  This Is quite low and does not allow for fine control.
 * Because of their large size they demand a lot movement between extremes. The need for the drive to move their complete arm to manipulate the joystick makes the motions clumsy compared to other controls. This can slow the ability to change the direction quickly.
 * They must be mounted to a solid place on the drivers station.  This limits the drivers movement to be able to see during the matches.
-* Our tests show that the joysticks has only 127 steps across each axis extreme.  This Is quite low and does not allow for fine control.
 * The physical tension, centering and the feel of the joystick cannot be adjusted.
 * They are difficult to transport because of the size and awkward shape.'
 
@@ -31,20 +31,53 @@ Cons:
 The Logitech F310 and Playstation controller are typical here.
 
 Pros:
+* The joysticks support 256 (8-bit) steps across each axis. This is twice the resolution of the standard joystick. This is a noticeable improvement over the standard Joystick.
 * Small portable controller, easy to transport.
 * Ergonomic, easy to hold.
 * Many driver familiar with the control.
 * Many well places buttons and triggers.
 * Well supported.
-* The joysticks support 256 (8-bit) steps across each axis. This is twice the resolution of the standard joystick. This is a noticeable improvement over the standard Joystick.
 
 Cons:
-* The joysticks are very small. This makes the fine control difficult.  We see this in tests when position values can be noisy. The quality of the potentiometer pots is not great.
+* The joysticks are very small. This makes the fine control difficult.  We see this in tests when position values can be noisy. The quality of the potentiometer pots is noisy at these resoltuions.
 * The physical tension, centering and the feel of the joystick cannot be adjusted.
 
 ## Video Game Racing Wheel
 
+At this time we have not tested a wheeled controller for resolution.  The physical make-up of the controller has stopped us from using this style.
+
+Pros:
+* Can allow for smoother driving motion of the robot simply through the wheel itself negotiating the left and right turning.  Less jerky then the to joystick tank drive.
+* New drivers are familiar with these controls.
+* Additional control buttons well placed
+
+Cons:
+* The size of the wheel and the need to actually turn it completely thru its radius makes slows down the ability for the driver to react and communicate large changes to the robot.
+* The accelerator is separate, demanding a foot or taking a hand off the controller to control speed. Reducing to one had driving.
+* Needs a permanent fixed base, limiting the drivers ability to move around to see the field.
+* Difficult to transport, large.
+
 ## USB RC Style Flight Simulator
+
+This is controller style we used for Freezy Drive 1.0. Generally we are appy with them and it is a good place to start. We use the Realflight Interlink and the [Realflight Elite Interlink Controller](http://www.realflight.com/products/rf7_5/gpmz4520.php).  There are many similar inexpensive USB controller available on EBAY for less the $80. The cons are more detailed here because of our experiences during competition.
+
+Pros:
+* The joysticks support 256 (8-bit) steps across each axis. This is twice the resolution of the standard joystick. This is a noticeable improvement over the standard Joystick.
+* Joysticks are longer then a gamepad and allow for much higher precision. Our tests show the easy repeatability and control even at the higher resolution. The gimbals are not noisy.
+* Small portable controller, easy to transport.
+* Ergonomic, easy to hold.
+* The sticks allow for thumb control or pinch style control, with helpful grip treatment in those areas.
+* Many driver familiar with the controller, especially if they have flown quadcopters or RC airplanes.
+* Many buttons and triggers.
+* Well supported in Windows as a joystick.
+
+Cons:
+* The quality of construction is low. With the rigors of competition we had to repair some parts. Most of the gimbal parts are plastic. The last controller we got did have metal pins for some of the smaller axles.
+* Replacement parts are not available for these inexpensive controllers.  WE had to laser cut new centering.  Any customization we needed to fabricate.
+* Spring tension can be adjusted with different springs, the centering and the feel of the joystick cannot be adjusted.
+* Button style may need to be changes.  We used push buttons and needed more momentary switches beyond the standard toggles.
+* The USB cable is fragile. With Freezy Drive 1 we replaced the cable with a more rugged cable.
+* The sticks need to be protected for transport and storage. There are many inexpensive ones available.
 
 ## Higher End RC Controller
 
