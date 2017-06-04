@@ -111,3 +111,5 @@ Cons:
 * The USB cable connector is on the back. It is a fragile placement. 
 
 ## Freezy Drive 2.0
+
+<img align="right" width="40%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/board_sketch.png">
