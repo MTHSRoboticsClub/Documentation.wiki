@@ -27,6 +27,7 @@ Cons:
 * The physical tension, centering and the feel of the joystick cannot be adjusted.
 * They are difficult to transport because of the size and awkward shape.'
 
+<img align="right" width="40%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/gamepad_sketch.png">
 ## Gamepad
 The Logitech F310 and Playstation controller are typical here.
 
