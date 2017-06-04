@@ -113,3 +113,9 @@ Cons:
 ## Freezy Drive 2.0
 
 <img align="right" width="40%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/board_sketch.png">
+
+Through our experiments with this, we have discovered ways to get a controller with better construction and higher resolutions. TO do this requires new electronics in the controllers.  We are currently looking to increase the resolution of the gimbals on a Taranis controller to 2500 steps across the axis range at a rate of 1000hz.  At these resolutions we can also implement a filter to further smooth the motion of the sticks.
+
+Most gimbals use a photometer on each axis.  These can, over time degraded in centering and accuracy. The new Freezy Drive controller will have hall effect sensors allowing for a much longer life do to the non-contact of hall effects.
+
+Freezy Drive 2.0 is an ongoing project, but to date the prototypes look hopeful.
