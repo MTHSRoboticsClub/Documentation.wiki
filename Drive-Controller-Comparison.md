@@ -90,4 +90,11 @@ Cons:
 
 <img align="right" width="40%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/taranis_sketch.png">
 
+A typical and very popular example of this controller is the [FrSky Taranis X9D Plus](http://www.frsky-rc.com/product/pro.php?pro_id=137). This is probably the most popular controller among quadcopter pilots.  There is a strong community supporting this controller.  There are also many mods that can be done to this radio.  The controller runs the open source software [OpenTX](http://www.open-tx.org/). Through the software all transmissions can be disabled. 
+
+This controller runs an STM32 chip. There is a real potential here to modify the OpenTX software to coordinate with the drivers station to use the built in display, speaker and the vibration to create an incredible FIRST specific controller.  This is beyond the expertise of our team at this time. But we will look into it.
+
+Pros:
+
+
 ## Freezy Drive 2.0
