@@ -6,9 +6,9 @@ Taking a technical look at driver control.
 ## Overview
 In our development of Freezy Drive we took a look at existing drive controller in FRC.  Here is a summary of some of those findings.
 
-<img align="right" width="40%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/joystick_resolution_sketch.png">
-
 ## The Gaming Joystick
+
+<img align="right" width="40%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/joystick_resolution_sketch.png">
 
 The default controller in FRC for many years has been the standard gaming joystick.
 
@@ -27,9 +27,10 @@ Cons:
 * The physical tension, centering and the feel of the joystick cannot be adjusted.
 * They are difficult to transport because of the size and awkward shape.'
 
+## Gamepad
+
 <img align="right" width="40%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/gamepad_sketch.png">
 
-## Gamepad
 The Logitech F310 and Playstation controller are typical here.
 
 Pros:
@@ -44,9 +45,9 @@ Cons:
 * The joysticks are very small. This makes the fine control difficult.  We see this in tests when position values can be noisy. The quality of the potentiometer pots is noisy at these resoltuions.
 * The physical tension, centering and the feel of the joystick cannot be adjusted.
 
-<img align="right" width="40%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/wheel_sketch.png">
-
 ## Video Game Racing Wheel
+
+<img align="right" width="40%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/wheel_sketch.png">
 
 At this time we have not tested a wheeled controller for resolution.  The physical make-up of the controller has stopped us from using this style.
 
