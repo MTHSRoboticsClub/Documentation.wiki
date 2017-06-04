@@ -84,7 +84,7 @@ Cons:
 * Limited spring tension adjustment with different springs, but the centering and the feel of the joystick cannot be adjusted.
 * Button style may need to be changes.  We used push buttons and needed more momentary switches beyond the standard toggles.
 * The USB cable is fragile. With Freezy Drive 1 we replaced the cable with a more rugged cable.
-* The sticks need to be protected for transport and storage. There are many inexpensive ones available.
+* The sticks need to be protected for transport and storage. There are many inexpensive carrying cases available.
 
 ## Higher End RC Controller
 
@@ -95,6 +95,19 @@ A typical and very popular example of this controller is the [FrSky Taranis X9D 
 This controller runs an STM32 chip. There is a real potential here to modify the OpenTX software to coordinate with the drivers station to use the built in display, speaker and the vibration to create an incredible FIRST specific controller.  This is beyond the expertise of our team at this time. But we will look into it.
 
 Pros:
+* The joysticks support 256 (8-bit) steps across each axis. This is twice the resolution of the standard joystick. This is a noticeable improvement over the standard Joystick.
+* Joysticks are adjustable in many many ways. Length, tip style, spring tension (infinite) and overall tension to rotation. Our tests show the easy repeatability and control even at the higher resolution. The gimbals very nice.
+* The quality of construction is better.  The gimbals have many metal parts to add to the ruggedness and smoothness of the controller.
+* Small portable controller, easy to transport.
+* Ergonomic, easy to hold.
+* The sticks allow for thumb control or pinch style control, with helpful grip treatment in those areas. There are many customer tips available.
+* Replacement parts are readily available for these controllers.  There is a lot of customized parts available for this popular controller.
+* Many driver familiar with the controller, especially if they have flown quadcopters or RC airplanes.
+* Many buttons and triggers.
+* Well supported in Windows as a joystick.
 
+Cons:
+* Button style may need to be changes.  We used push buttons and needed more momentary switches beyond the standard toggles.
+* The USB cable connector is on the back. It is a fragile placement. 
 
 ## Freezy Drive 2.0
