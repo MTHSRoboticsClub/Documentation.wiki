@@ -88,4 +88,6 @@ Cons:
 
 ## Higher End RC Controller
 
+<img align="right" width="40%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/taranis_sketch.png">
+
 ## Freezy Drive 2.0
