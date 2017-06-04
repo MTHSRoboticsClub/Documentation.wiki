@@ -74,7 +74,7 @@ Pros:
 Cons:
 * The quality of construction is low. With the rigors of competition we had to repair some parts. Most of the gimbal parts are plastic. The last controller we got did have metal pins for some of the smaller axles.
 * Replacement parts are not available for these inexpensive controllers.  WE had to laser cut new centering.  Any customization we needed to fabricate.
-* Spring tension can be adjusted with different springs, the centering and the feel of the joystick cannot be adjusted.
+* Limited spring tension adjustment with different springs, but the centering and the feel of the joystick cannot be adjusted.
 * Button style may need to be changes.  We used push buttons and needed more momentary switches beyond the standard toggles.
 * The USB cable is fragile. With Freezy Drive 1 we replaced the cable with a more rugged cable.
 * The sticks need to be protected for transport and storage. There are many inexpensive ones available.
