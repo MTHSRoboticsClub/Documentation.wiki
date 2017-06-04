@@ -59,7 +59,7 @@ Cons:
 
 ## USB RC Style Flight Simulator
 
-This is controller style we used for Freezy Drive 1.0. Generally we are appy with them and it is a good place to start. We use the Realflight Interlink and the [Realflight Elite Interlink Controller](http://www.realflight.com/products/rf7_5/gpmz4520.php).  There are many similar inexpensive USB controller available on EBAY for less the $80. The cons are more detailed here because of our experiences during competition.
+This is controller style we used for [Freezy Drive 1.0](https://github.com/MTHSRoboticsClub/Documentation/wiki/Freezy-Drive-2017). Generally we are happy with them and it is a good place to start. We use the Realflight Interlink and the [Realflight Elite Interlink Controller](http://www.realflight.com/products/rf7_5/gpmz4520.php).  There are many similar inexpensive USB controller available on EBAY for less the $80. The cons are more detailed here because of our experiences during competition.
 
 Pros:
 * The joysticks support 256 (8-bit) steps across each axis. This is twice the resolution of the standard joystick. This is a noticeable improvement over the standard Joystick.
