@@ -37,7 +37,7 @@ Pros:
 * The joysticks support 256 (8-bit) steps across each axis. This is twice the resolution of the standard joystick. This is a noticeable improvement over the standard Joystick.
 * Small portable controller, easy to transport.
 * Ergonomic, easy to hold.
-* Many driver familiar with the control.
+* Many drivers are familiar with the control.
 * Many well places buttons and triggers.
 * Well supported.
 
