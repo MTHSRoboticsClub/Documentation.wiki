@@ -74,7 +74,7 @@ Pros:
 * Small portable controller, easy to transport.
 * Ergonomic, easy to hold.
 * The sticks allow for thumb control or pinch style control, with helpful grip treatment in those areas.
-* Many driver familiar with the controller, especially if they have flown quadcopters or RC airplanes.
+* Many drivers are familiar with the controller, especially if they have flown quadcopters or RC airplanes.
 * Many buttons and triggers.
 * Well supported in Windows as a joystick.
 
@@ -96,13 +96,13 @@ This controller runs an STM32 chip. There is a real potential here to modify the
 
 Pros:
 * The joysticks support 256 (8-bit) steps across each axis. This is twice the resolution of the standard joystick. This is a noticeable improvement over the standard Joystick.
-* Joysticks are adjustable in many many ways. Length, tip style, spring tension (infinite) and overall tension to rotation. Our tests show the easy repeatability and control even at the higher resolution. The gimbals very nice.
+* Joysticks are adjustable in many many ways. Length, tip style, spring tension (infinite) and overall tension to rotation. Our tests show the easy repeatability and control even at the higher resolution. The gimbals are very nice.
 * The quality of construction is better.  The gimbals have many metal parts to add to the ruggedness and smoothness of the controller.
 * Small portable controller, easy to transport.
 * Ergonomic, easy to hold.
 * The sticks allow for thumb control or pinch style control, with helpful grip treatment in those areas. There are many customer tips available.
-* Replacement parts are readily available for these controllers.  There is a lot of customized parts available for this popular controller.
-* Many driver familiar with the controller, especially if they have flown quadcopters or RC airplanes.
+* Replacement parts are readily available for these controllers.  There are a lot of customized parts available for this popular controller.
+* Many drivers are familiar with the controller, especially if they have flown quadcopters or RC airplanes.
 * Many buttons and triggers.
 * Well supported in Windows as a joystick.
 
@@ -116,6 +116,6 @@ Cons:
 
 Through our experiments with this, we have discovered ways to get a controller with better construction and higher resolutions. TO do this requires new electronics in the controllers.  We are currently looking to increase the resolution of the gimbals on a Taranis controller to 2500 steps across the axis range at a rate of 1000hz.  At these resolutions we can also implement a filter to further smooth the motion of the sticks.
 
-Most gimbals use a photometer on each axis.  These can, over time degraded in centering and accuracy. The new Freezy Drive controller will have hall effect sensors allowing for a much longer life do to the non-contact of hall effects.
+Most gimbals use a potentiometer on each axis.  These can, over time degraded in centering and accuracy. The new Freezy Drive controller will have hall effect sensors allowing for a much longer life do to the non-contact of hall effects.
 
 Freezy Drive 2.0 is an ongoing project, but to date the prototypes look hopeful.
