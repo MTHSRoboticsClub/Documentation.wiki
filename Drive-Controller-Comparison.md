@@ -12,7 +12,9 @@ In our development of Freezy Drive we took a look at existing drive controller i
 
 The default controller in FRC for many years has been the standard gaming joystick.
 
-Pros:
+**Axis Resolution:** 127 steps
+
+**Pros:**
 * They are readily available.
 * They are inexpensive
 * They are ergonomic with well placed triggers and buttons.
@@ -20,7 +22,7 @@ Pros:
 * They can also have a 3rd twist axis on the joystick
 * Generally rugged construction, they will last for years.
 
-Cons:
+**Cons:**
 * Our tests show that the joysticks has only 127 steps across each axis extreme.  This Is quite low and does not allow for fine control.
 * Because of their large size they demand a lot movement between extremes. The need for the drive to move their complete arm to manipulate the joystick makes the motions clumsy compared to other controls. This can slow the ability to change the direction quickly.
 * They must be mounted to a solid place on the drivers station.  This limits the drivers movement to be able to see during the matches.
@@ -33,7 +35,9 @@ Cons:
 
 The Logitech F310 and Playstation controller are typical here.
 
-Pros:
+**Axis Resolution:** 256 steps
+
+**Pros:**
 * The joysticks support 256 (8-bit) steps across each axis. This is twice the resolution of the standard joystick. This is a noticeable improvement over the standard Joystick.
 * Small portable controller, easy to transport.
 * Ergonomic, easy to hold.
@@ -41,7 +45,7 @@ Pros:
 * Many well places buttons and triggers.
 * Well supported.
 
-Cons:
+**Cons:**
 * The joysticks are very small. This makes the fine control difficult.  We see this in tests when position values can be noisy. The quality of the potentiometer pots is noisy at these resoltuions.
 * The physical tension, centering and the feel of the joystick cannot be adjusted.
 
@@ -51,12 +55,14 @@ Cons:
 
 At this time we have not tested a wheeled controller for resolution.  The physical make-up of the controller has stopped us from using this style.
 
-Pros:
+**Axis Resolution:** 156 steps
+
+**Pros:**
 * Can allow for smoother driving motion of the robot simply through the wheel itself negotiating the left and right turning.  Less jerky then the to joystick tank drive.
 * New drivers are familiar with these controls.
 * Additional control buttons well placed
 
-Cons:
+**Cons:**
 * The size of the wheel and the need to actually turn it completely thru its radius makes slows down the ability for the driver to react and communicate large changes to the robot.
 * The accelerator is separate, demanding a foot or taking a hand off the controller to control speed. Reducing to one had driving.
 * Needs a permanent fixed base, limiting the drivers ability to move around to see the field.
@@ -68,7 +74,9 @@ Cons:
 
 This is controller style we used for [Freezy Drive 1.0](https://github.com/MTHSRoboticsClub/Documentation/wiki/Freezy-Drive-2017). Generally we are happy with them and it is a good place to start. We use the Realflight Interlink and the [Realflight Elite Interlink Controller](http://www.realflight.com/products/rf7_5/gpmz4520.php).  There are many similar inexpensive USB controller available on EBAY for less the $80. The cons are more detailed here because of our experiences during competition.
 
-Pros:
+**Axis Resolution:** 256steps
+
+**Pros:**
 * The joysticks support 256 (8-bit) steps across each axis. This is twice the resolution of the standard joystick. This is a noticeable improvement over the standard Joystick.
 * Joysticks are longer then a gamepad and allow for much higher precision. Our tests show the easy repeatability and control even at the higher resolution. The gimbals are not noisy.
 * Small portable controller, easy to transport.
@@ -78,7 +86,7 @@ Pros:
 * Many buttons and triggers.
 * Well supported in Windows as a joystick.
 
-Cons:
+**Cons:**
 * The quality of construction is low. With the rigors of competition we had to repair some parts. Most of the gimbal parts are plastic. The last controller we got did have metal pins for some of the smaller axles.
 * Replacement parts are not available for these inexpensive controllers.  WE had to laser cut new centering.  Any customization we needed to fabricate.
 * Limited spring tension adjustment with different springs, but the centering and the feel of the joystick cannot be adjusted.
@@ -94,7 +102,9 @@ A typical and very popular example of this controller is the [FrSky Taranis X9D 
 
 This controller runs an STM32 chip. There is a real potential here to modify the OpenTX software to coordinate with the drivers station to use the built in display, speaker and the vibration to create an incredible FIRST specific controller.  This is beyond the expertise of our team at this time. But we will look into it.
 
-Pros:
+**Axis Resolution:** 256 steps
+
+**Pros:**
 * The joysticks support 256 (8-bit) steps across each axis. This is twice the resolution of the standard joystick. This is a noticeable improvement over the standard Joystick.
 * Joysticks are adjustable in many many ways. Length, tip style, spring tension (infinite) and overall tension to rotation. Our tests show the easy repeatability and control even at the higher resolution. The gimbals are very nice.
 * The quality of construction is better.  The gimbals have many metal parts to add to the ruggedness and smoothness of the controller.
@@ -106,7 +116,7 @@ Pros:
 * Many buttons and triggers.
 * Well supported in Windows as a joystick.
 
-Cons:
+**Cons:**
 * Button style may need to be changes.  We used push buttons and needed more momentary switches beyond the standard toggles.
 * The USB cable connector is on the back. It is a fragile placement. 
 
