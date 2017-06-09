@@ -133,11 +133,12 @@ This controller runs an STM32 chip. There is a real potential here to modify the
 
 **Pros:**
 * The joysticks support 256 (8-bit) steps across each axis. This is twice the resolution of the standard joystick. This is a noticeable improvement over the standard Joystick.
-* Joysticks are adjustable in many many ways. Length, tip style, spring tension (infinite) and overall tension to rotation. Our tests show the easy repeatability and control even at the higher resolution. The gimbals are very nice.
+* Joysticks are adjustable in many many ways. Length, tip style, spring tension (infinite) and overall tension to rotation. Each individual axis can be customized in this way. So the feel of a gimbal in the horizontal axis may be adjusted independently of its vertical axis.
+* Our tests show the easy repeatability and control even at the higher resolution. The gimbals are very nice.
 * The quality of construction is better.  The gimbals have many metal parts to add to the ruggedness and smoothness of the controller.
 * Small portable controller, easy to transport.
 * Ergonomic, easy to hold.
-* The sticks allow for thumb control or pinch style control, with helpful grip treatment in those areas. There are many customer tips available.
+* The sticks allow for thumb control or pinch style control, with helpful grip treatment in those areas. There are many custom tips available.
 * Replacement parts are readily available for these controllers.  There are a lot of customized parts available for this popular controller.
 * Many drivers are familiar with the controller, especially if they have flown quadcopters or RC airplanes.
 * Many buttons and triggers.
