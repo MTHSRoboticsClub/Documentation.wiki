@@ -29,13 +29,15 @@ The default controller in FRC for many years has been the standard gaming joysti
 * The physical tension, centering and the feel of the joystick cannot be adjusted.
 * They are difficult to transport because of the size and awkward shape.'
 
-## Gamepad
+## Gamepad Standard
 
 <img align="right" width="40%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/gamepad_sketch.png">
 
 The Logitech F310 and Playstation controller are typical here.
 
-**Axis Resolution:** 256 steps
+**Axis Resolution:** 
+* Logitech Dual Action: 127 steps (no steps on triggers)
+* Logitech F310: 256 steps (triggers 100 steps)
 
 **Pros:**
 * The joysticks support 256 (8-bit) steps across each axis. This is twice the resolution of the standard joystick. This is a noticeable improvement over the standard Joystick.
@@ -46,7 +48,32 @@ The Logitech F310 and Playstation controller are typical here.
 * Well supported.
 
 **Cons:**
-* The joysticks are very small. This makes the fine control difficult.  We see this in tests when position values can be noisy. The quality of the potentiometer pots is noisy at these resoltuions.
+* The joysticks are very small. This makes the fine control difficult.  We see this in tests when position values can be noisy. The quality of the potentiometer pots is noisy at these resolutions.
+* The physical tension, centering and the feel of the joystick cannot be adjusted.
+
+## XBox One and Xbox Elite
+
+<img align="right" width="40%" src="https://github.com/MTHSRoboticsClub/Documentation/blob/master/images/xbox_sketch.png">
+
+The Xbox One series controllers are in a league of their own.  Simple on the resolution of the joystick axis can these be considered a much more precise controller then other gamepads.
+
+**Axis Resolution:**
+* Xbox One: 800 steps
+* Xbox One Elite: 1800 steps
+* Triggers: 100 steps
+
+**Pros:**
+* The joysticks support 800/1800 (10/12-bit w/filtering) steps across each axis is amazing. This is approximately 10 times more resolution of the standard joystick. This is a noticeable improvement over the standard Joystick.
+* Small portable controller, easy to transport.
+* Ergonomic, easy to hold.
+* Many drivers are familiar with the control.
+* Many well places buttons and triggers.
+* Joysticks length can be adjusted on Elite controllers.
+* Well supported.
+
+**Cons:**
+* The joysticks are very small. This makes the fine control difficult.  We see this in tests when position values can be noisy. The quality of the potentiometer pots is noisy at these resolutions.
+* Centering is a little inconsistent.  A deadzone is very important for centering.
 * The physical tension, centering and the feel of the joystick cannot be adjusted.
 
 ## Video Game Racing Wheel
