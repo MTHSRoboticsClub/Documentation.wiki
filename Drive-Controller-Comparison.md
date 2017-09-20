@@ -148,7 +148,7 @@ This controller runs an STM32 chip. There is a real potential here to modify the
 * Button style may need to be changes.  We used push buttons and needed more momentary switches beyond the standard toggles.
 * The USB cable connector is on the back. It is a fragile placement. 
 
-</br>
+<p style="page-break-after: always;">&nbsp;</p>
 
 ## Freezy Drive 2.0
 
