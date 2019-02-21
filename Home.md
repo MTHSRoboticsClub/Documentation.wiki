@@ -7,6 +7,7 @@ The home of [Chillout team 1778](http://first1778.org/) competing in FIRST FRC.
   * Comparing Driver Controls. Is there something better?
   * What makes a good gimbal?
   * As good as it gets.....
+* Freezy Board 2019 (WIP.MD)
 
 ## Software Projects
 * [Using Raspberry Pi for Vision Targeting and Video](Vision-with-Raspberry-Pi-and-OpenCL)
